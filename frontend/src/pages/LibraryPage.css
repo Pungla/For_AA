@@ -1,0 +1,108 @@
+.library {
+  display: grid;
+  gap: 0.9rem;
+}
+
+@media (min-width: 700px) {
+  .library {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.dictionary {
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.dictionary__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.dictionary__head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+}
+
+.dictionary p {
+  margin: 0.35rem 0 0;
+}
+
+.dictionary__count {
+  margin-bottom: 0.75rem !important;
+  color: var(--text-faint);
+}
+
+.dictionary .form-actions {
+  margin-top: auto;
+}
+
+.word-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.word-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 0.75rem 0.75rem 0.75rem 1rem;
+}
+
+.word-list li + li {
+  border-top: 1px solid var(--border);
+}
+
+.word-list__text {
+  flex: 1;
+}
+
+.word-list__word {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.word-list__translation {
+  color: var(--text-muted);
+}
+
+.word-list__example {
+  margin-top: 0.2rem;
+  color: var(--text-faint);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.92rem;
+}
+
+.dictionary-added {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.dictionary-added .badge {
+  gap: 0.25rem;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}

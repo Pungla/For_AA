@@ -1,0 +1,137 @@
+.settings {
+  max-width: 720px;
+}
+
+.settings__section {
+  margin-bottom: 2rem;
+}
+
+.settings__section h2 {
+  margin-bottom: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 650;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.settings__list {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.setting {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1.25rem;
+  min-height: 60px;
+  padding: 0.75rem 1rem;
+}
+
+.setting + .setting {
+  border-top: 1px solid var(--border);
+}
+
+.setting__text {
+  display: flex;
+  flex: 1 1 260px;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.setting__title {
+  font-weight: 550;
+}
+
+.setting__hint {
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.setting__control {
+  width: auto;
+  min-width: 200px;
+  max-width: 100%;
+}
+
+.setting__control--short {
+  width: 7.5rem;
+  min-width: 0;
+}
+
+.setting__range {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+}
+
+.settings__note {
+  margin: 0.5rem 0.25rem 0;
+  color: var(--text-faint);
+  font-size: 0.85rem;
+}
+
+.settings__test {
+  margin-top: 0.75rem;
+}
+
+.settings__logout {
+  margin-top: 1rem;
+}
+
+.setting__number {
+  width: 5rem;
+  text-align: right;
+}
+
+.push-status {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+  font-size: 0.92rem;
+}
+
+.push-status p {
+  margin: 0 0 0.4rem;
+}
+
+.push-status__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.push-status__list li {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr auto;
+  gap: 0.75rem;
+  padding: 0.35rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.push-status__time {
+  color: var(--text-faint);
+}
+
+.push-status__ok {
+  color: var(--good);
+}
+
+.push-status__fail {
+  color: var(--again);
+}
+
+@media (max-width: 600px) {
+  .push-status__list li {
+    grid-template-columns: 1fr auto;
+  }
+
+  .push-status__time {
+    grid-column: 1 / -1;
+  }
+}

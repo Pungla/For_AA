@@ -1,0 +1,16 @@
+# backend
+backend/target/
+backend/src/main/resources/static/
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dev-dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# локальные настройки и пароли
+.env

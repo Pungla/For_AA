@@ -1,0 +1,151 @@
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.stats h1 {
+  margin-bottom: 0.25rem;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+@media (min-width: 760px) {
+  .tiles {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.tile__label {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.tile__value {
+  font-size: 1.75rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.tile__note {
+  color: var(--text-faint);
+  font-size: 0.82rem;
+}
+
+.chart-card {
+  padding: 1.1rem 1.2rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.chart-card h2 {
+  margin: 0;
+}
+
+.chart-card__sub {
+  margin: 0.15rem 0 0.9rem;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.chart {
+  position: relative;
+  height: 240px;
+}
+
+.chart--short {
+  height: 200px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.legend--below {
+  margin: 0.75rem 0 0;
+}
+
+.legend__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+
+.legend__value {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* одна полоса, разделённая на части: 2px фона между блоками */
+.segbar {
+  display: flex;
+  gap: 2px;
+  height: 28px;
+}
+
+.segbar__part {
+  display: flex;
+  align-items: center;
+  min-width: 4px;
+  padding: 0 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.chart-table {
+  margin-top: 0.75rem;
+  font-size: 0.88rem;
+}
+
+.chart-table summary {
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.chart-table table {
+  margin-top: 0.5rem;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.chart-table th,
+.chart-table td {
+  padding: 0.25rem 1.25rem 0.25rem 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.chart-table th {
+  color: var(--text-muted);
+  font-weight: 550;
+}
